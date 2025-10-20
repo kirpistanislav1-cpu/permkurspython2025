@@ -16,7 +16,7 @@ def api_client():
     return ApiClient(BASE_URL)
 
 def test_create_pet(api_client):
-
+# 123565
    # Тело запроса
     data = {
         "id": pet_id,
